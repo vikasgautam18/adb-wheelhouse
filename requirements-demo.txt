@@ -1,0 +1,8 @@
+# Demo requirements with real transitive dependency trees.
+# Neither package is pre-installed on Databricks runtimes, and both pull in
+# several extra wheels so we can see transitive resolution at work.
+#
+#   praw  -> prawcore, update_checker, websocket-client (+ requests stack)
+#   arrow -> python-dateutil, types-python-dateutil, six
+praw==7.7.1
+arrow==1.3.0

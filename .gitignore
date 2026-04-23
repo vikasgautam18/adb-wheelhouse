@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+dist/
+*.whl
+*.wheelhouse.whl
+*.tar.gz
+*.zip
+
+# Local credentials / secrets (belt-and-braces)
+.databrickscfg
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
